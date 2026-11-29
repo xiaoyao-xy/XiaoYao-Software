@@ -1,0 +1,26 @@
+{
+  "backupManifestUrl": "",
+  "fallbackDownloadUrl": "",
+  "tagId": "xiaoyaojianji",
+  "displayName": "\u900D\u9065\u7B80\u7B08",
+  "versionName": "1.0.87",
+  "title": "\u900D\u9065\u7B80\u7B08v1.0.87\u7248\u672C",
+  "content": "\u4F18\u5316\u4F7F\u7528\u4F53\u9A8C\uFF01",
+  "downloadUrl": "https://github.com/xiaoyao-xy/XiaoYao-Software/releases/download/xiaoyaojianji-v1.0.87/default.exe",
+  "sha256": "3dcab5917909a95b9399295e60e1aee1104cfa7ee70475808db4d89894f73756",
+  "size": 2408448,
+  "platform": "windows-x64",
+  "platforms": [
+    {
+      "id": "windows-x64",
+      "downloadUrl": "https://github.com/xiaoyao-xy/XiaoYao-Software/releases/download/xiaoyaojianji-v1.0.87/default.exe",
+      "sha256": "3dcab5917909a95b9399295e60e1aee1104cfa7ee70475808db4d89894f73756",
+      "size": 2408448
+    }
+  ],
+  "publishedAt": 1795954751000,
+  "forceUpdate": false,
+  "enabled": true,
+  "displayUpdatedAt": 0,
+  "announcement": null
+}
